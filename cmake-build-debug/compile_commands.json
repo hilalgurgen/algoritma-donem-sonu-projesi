@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/ozel/CLionProjects/servisproje/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.2.1\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\servisproje.dir\\main.c.obj -c C:\\Users\\ozel\\CLionProjects\\servisproje\\main.c",
+  "file": "C:/Users/ozel/CLionProjects/servisproje/main.c",
+  "output": "C:/Users/ozel/CLionProjects/servisproje/cmake-build-debug/CMakeFiles/servisproje.dir/main.c.obj"
+}
+]

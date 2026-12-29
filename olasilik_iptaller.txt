@@ -1,0 +1,18 @@
+doluluk orani:0.40 oldugu zaman iptal olan otobusler gösterilmektedir
+iptal edildi	plaka:       06FJ9954	doluluk orani:0.15
+iptal edildi	plaka:      06VUD8346	doluluk orani:0.11
+iptal edildi	plaka:        06D9852	doluluk orani:0.24
+iptal edildi	plaka:       06DO1213	doluluk orani:0.07
+iptal edildi	plaka:       06MF7451	doluluk orani:0.19
+iptal edildi	plaka:      06AGH9745	doluluk orani:0.31
+iptal edildi	plaka:      06LKD9578	doluluk orani:0.23
+iptal edildi	plaka:       06FH9574	doluluk orani:0.39
+iptal edildi	plaka:      06EFK5954	doluluk orani:0.25
+iptal edildi	plaka:      06YEK8447	doluluk orani:0.24
+iptal edildi	plaka:        06V4548	doluluk orani:0.15
+iptal edildi	plaka:       06GL5874	doluluk orani:0.29
+iptal edildi	plaka:      06EGF6554	doluluk orani:0.37
+iptal edildi	plaka:       06FL5548	doluluk orani:0.26
+iptal edildi	plaka:        06B5689	doluluk orani:0.38
+iptal edildi	plaka:      06OBA6546	doluluk orani:0.18
+iptal edilen arac sayisi:16
